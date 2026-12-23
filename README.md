@@ -225,6 +225,8 @@ BGP picks the best path using this order (simplified):
 
 ## 🗺️ Lab Topology
 
+![Network topology](images/topology.png)
+
 ```
                       ┌──────────────── EBGP ────────────────┐
                       │                                       │
@@ -461,6 +463,22 @@ B     192.168.2.0/24 [20/0] via 1.1.1.2, 00:02:39
 ## 🧰 Skills Demonstrated
 
 `BGP` · `EBGP` · `Autonomous Systems` · `Path Vector Routing` · `AS-Path` · `Administrative Distance` · `Cisco IOS` · `GNS3` · `Routing Table Analysis` · `Network Troubleshooting` · `Network Documentation`
+
+---
+
+## 📸 Screenshots
+
+**R2 configuration**
+
+![R2 configuration](images/01-r2-configuration.png)
+
+**R2 IP BGP**
+
+![R2 IP BGP](images/02-r2-ip-bgp.png)
+
+**R1 IP route**
+
+![R1 IP route](images/03-r1-ip-route.png)
 
 ---
 
